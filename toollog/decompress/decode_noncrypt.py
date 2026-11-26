@@ -270,7 +270,7 @@ def decompress(src: list[str] | None = None, dest='', callback: Optional[Callabl
                 # ret, msg = process_single_file(src_p, dest_p)
                 # result.append((ret, msg))
             else:
-                _depress_callback(f'ParseFile: {scr_p.as_posix()} isn\'t file.')
+                _depress_callback(f'ParseFile: {src_p.as_posix()} isn\'t file.')
     else:
         # 空
         _depress_callback(f'Warning: source file does not exist.')
